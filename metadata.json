@@ -1,0 +1,7 @@
+{
+  "name": "Bittencort compara",
+  "description": "Uma plataforma colaborativa para criar listas de compras em tempo real, com comparação de preços automática em supermercados próximos para ajudar os usuários a economizar.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
